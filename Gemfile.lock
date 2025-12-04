@@ -105,6 +105,9 @@ GEM
       reline (>= 0.3.8)
     declarative (0.0.20)
     dotenv (3.2.0)
+    dotenv-rails (3.2.0)
+      dotenv (= 3.2.0)
+      railties (>= 6.1)
     drb (2.2.3)
     ed25519 (1.4.0)
     erb (6.0.0)
@@ -472,10 +475,12 @@ DEPENDENCIES
   capybara
   cssbundling-rails
   debug
+  dotenv-rails
   google-api-client
   jbuilder
   jsbundling-rails
   kamal
+  omniauth
   omniauth-google-oauth2
   pg (~> 1.1)
   propshaft
