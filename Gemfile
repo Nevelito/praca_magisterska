@@ -21,12 +21,12 @@ gem "jbuilder"
 
 
 # gems that we for this project
-gem 'google-api-client'         # Komunikacja z API Google
-gem 'omniauth'
-gem 'omniauth-google-oauth2'    # Logowanie i autoryzacja OAuth
-gem 'sidekiq'                   # Przetwarzanie asynchroniczne
-gem 'redis'                     # Back-end dla Sidekiq
-gem 'twilio-ruby'               # Wysyłka wiadomości SMS
+gem "google-api-client"         # Komunikacja z API Google
+gem "omniauth"
+gem "omniauth-google-oauth2"    # Logowanie i autoryzacja OAuth
+gem "sidekiq"                   # Przetwarzanie asynchroniczne
+gem "redis"                     # Back-end dla Sidekiq
+gem "twilio-ruby"               # Wysyłka wiadomości SMS
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
@@ -61,7 +61,7 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 
-  gem 'dotenv-rails' # For credentials and Google client info
+  gem "dotenv-rails" # For credentials and Google client info
 end
 
 group :development do

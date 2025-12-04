@@ -1,6 +1,6 @@
 class SessionsController < ApplicationController
   def omniauth
-    auth = request.env['omniauth.auth']
+    auth = request.env["omniauth.auth"]
 
     @user = User.find_or_create_from_omniauth(auth)
 
