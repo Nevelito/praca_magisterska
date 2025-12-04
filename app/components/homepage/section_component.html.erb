@@ -1,0 +1,22 @@
+<section class="py-16 md:py-24 bg-gray-50 <%= if @view=='steps' then 'bg-white' end %>">
+  <div class="container mx-auto px-4 max-w-6xl <%= if @view==nil then 'text-center' end %>">
+    <h2 class="text-3xl md:text-4xl text-center font-bold mb-12 text-gray-800"><%= @title %></h2>
+
+    <% case @view %>
+    <% when "cards" %>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <%= render Homepage::CardComponent.new(title: t("homepage.sections.cards.first.title"), description: t("homepage.sections.cards.first.description")) %>
+        <%= render Homepage::CardComponent.new(title: t("homepage.sections.cards.second.title"), description: t("homepage.sections.cards.second.description")) %>
+        <%= render Homepage::CardComponent.new(title: t("homepage.sections.cards.third.title"), description: t("homepage.sections.cards.third.description")) %>
+      </div>
+    <% when "steps" %>
+      <div class="relative flex flex-col md:flex-row justify-center items-start space-y-8 md:space-y-0 md:space-x-12">
+        <%= render Homepage::StepComponent.new(number: 1, title: t("homepage.sections.steps.first.title"), description: t("homepage.sections.steps.first.description")) %>
+        <%= render Homepage::StepComponent.new(number: 2, title: t("homepage.sections.steps.second.title"), description: t("homepage.sections.steps.second.description")) %>
+        <%= render Homepage::StepComponent.new(number: 3, title: t("homepage.sections.steps.third.title"), description: t("homepage.sections.steps.third.description")) %>
+      </div>
+    <% else %>
+      <%= render ButtonComponent.new(text: t('homepage.sections.start_optimizing_notifications'), path: root_path) %>
+    <% end %>
+  </div>
+</section>

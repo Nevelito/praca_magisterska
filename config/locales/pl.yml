@@ -1,0 +1,43 @@
+pl:
+  homepage:
+    footer:
+      diploma_project:
+        title: "Projekt Dyplomowy:"
+        description: "Implementacja i ocena architektury opartej na zdarzeniach dla systemu powiadomień czasu rzeczywistego."
+      author:
+        label: "Wykonanie i implementacja:"
+      copyright: "Wszystkie prawa zastrzeżone."
+    heading:
+      and: "i"
+      headline: "Niezawodność. Precyzja.<br> Czas Rzeczywisty."
+      tagline_part1: "Twój osobisty asystent, który zapewnia, że każde przypomnienie z Google Calendar dotrze do Ciebie"
+      tagline_part2_instant: "natychmiast"
+      tagline_part3_precise: "dokładnie"
+      tagline_part4: ", kiedy tego potrzebujesz."
+      cta_button: "Zacznij (Połącz Google Calendar)"
+      disclaimer: "Bezpieczne logowanie przez Google OAuth 2.0. Zadbaj o swoją organizację teraz."
+    sections:
+      title: "Nie pozwól, by Cię wyprzedzono."
+      start_optimizing_notifications: "Zacznij Optymalizację Powiadomień"
+      steps:
+        title: "Rozpocznij w 3 Szybkich Krokach"
+        first:
+          title: "Połącz Kalendarz Google"
+          description: "Użyj swojego konta Google, aby bezpiecznie autoryzować system. To wszystko, synchronizacja działa!"
+        second:
+          title: "Dostosuj Powiadomienia"
+          description: "Wybierz wydarzenia i określ: ile czasu wcześniej oraz jak chcesz otrzymać alert (SMS i/lub E-mail)."
+        third:
+          title: "Ciesz się Spokojem"
+          description: "Gotowe! Nasza architektura pracuje w tle, gwarantując niezawodne i precyzyjne alarmy na czas."
+      cards:
+        title: "Wyższa Klasa Powiadomień."
+        first:
+          title: "Personalizacja Czasu"
+          description: "Ustaw alert na <strong>minuty, a nie stałe bloki</strong>. 90 minut przed dojazdem? 2 dni przed deadline'em? Dostosuj każdą regułę indywidualnie."
+        second:
+          title: "Podwójna Gwarancja Dostawy"
+          description: "Krytyczne powiadomienia wysyłamy przez <strong>dedykowany SMS i e-mail</strong>. Minimalizujemy ryzyko przegapienia ważnego terminu do zera."
+        third:
+          title: "Architektura Event-Driven"
+          description: "Reagujemy na zmiany w Twoim Kalendarzu <strong>błyskawicznie</strong>. Oznacza to <strong>minimalną latencję</strong> i stałą, niską eksploatację zasobów serwera."

@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  get "homepage/index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
   get "/login", to: redirect("/auth/google_oauth2") # For login with Google
   get "/auth/:provider/callback", to: "sessions#omniauth" # callback with Google user with tokens

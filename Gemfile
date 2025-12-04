@@ -21,12 +21,14 @@ gem "jbuilder"
 
 
 # gems that we for this project
-gem "google-api-client"         # Komunikacja z API Google
+gem "google-api-client"         # Communication with API Google
 gem "omniauth"
-gem "omniauth-google-oauth2"    # Logowanie i autoryzacja OAuth
+gem "omniauth-google-oauth2"    # Login and OAuth
 gem "sidekiq"                   # Przetwarzanie asynchroniczne
-gem "redis"                     # Back-end dla Sidekiq
-gem "twilio-ruby"               # Wysyłka wiadomości SMS
+gem "redis"                     # Back-end for Sidekiq
+gem "twilio-ruby"               # Sending SMS
+gem "view_component"            # To simplify and reuse views
+gem 'i18n'                      # Locales
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"

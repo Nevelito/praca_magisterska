@@ -1,0 +1,5 @@
+<%= render Homepage::HeadingComponent.new %>
+<%= render Homepage::SectionComponent.new(title: t("homepage.sections.cards.title"), options: { view: "cards" }) %>
+<%= render Homepage::SectionComponent.new(title: t("homepage.sections.steps.title"), options: { view: "steps" }) %>
+<%= render Homepage::SectionComponent.new(title: t("homepage.sections.title")) %>
+<%= render Homepage::FooterComponent.new(full_name: 'Szymon Newel') %>

@@ -1,31 +1,44 @@
-# Files in the config/locales directory are used for internationalization and
-# are automatically loaded by Rails. If you want to use locales other than
-# English, add the necessary files in this directory.
-#
-# To use the locales, use `I18n.t`:
-#
-#     I18n.t "hello"
-#
-# In views, this is aliased to just `t`:
-#
-#     <%= t("hello") %>
-#
-# To use a different locale, set it with `I18n.locale`:
-#
-#     I18n.locale = :es
-#
-# This would use the information in config/locales/es.yml.
-#
-# To learn more about the API, please read the Rails Internationalization guide
-# at https://guides.rubyonrails.org/i18n.html.
-#
-# Be aware that YAML interprets the following case-insensitive strings as
-# booleans: `true`, `false`, `on`, `off`, `yes`, `no`. Therefore, these strings
-# must be quoted to be interpreted as strings. For example:
-#
-#     en:
-#       "yes": yup
-#       enabled: "ON"
-
 en:
   hello: "Hello world"
+  homepage:
+    footer:
+      diploma_project:
+        title: "Diploma Project:"
+        description: "Implementation and evaluation of an event-driven architecture for a real-time notification system."
+      author:
+        label: "Executed and implemented by:"
+      copyright: "All rights reserved."
+    heading:
+      and: "and"
+      headline: "Reliability. Precision.<br> Real-Time."
+      tagline_part1: "Your personal assistant ensuring every Google Calendar reminder reaches you"
+      tagline_part2_instant: "instantly"
+      tagline_part3_precise: "precisely"
+      tagline_part4: ", when you need it."
+      cta_button: "Get Started (Connect Google Calendar)"
+      disclaimer: "Secure login via Google OAuth 2.0. Take control of your organization now."
+    sections:
+      title: "Don't let time get ahead of you."
+      start_optimizing_notifications: "Start Optimizing Notifications"
+      steps:
+        title: "Start in 3 Quick Steps"
+        first:
+          title: "Connect Google Calendar"
+          description: "Use your Google account to securely authorize the system. That's it, synchronization is active!"
+        second:
+          title: "Customize Notifications"
+          description: "Select events and specify: how much time in advance and how you want to receive the alert (SMS and/or Email)."
+        third:
+          title: "Enjoy Peace of Mind"
+          description: "Done! Our architecture works in the background, guaranteeing reliable and precise alerts on time."
+      cards:
+        title: "A Higher Class of Notifications."
+        first:
+          title: "Time Personalization"
+          description: "Set alerts for <strong>minutes, not fixed blocks</strong>. 90 minutes before a commute? 2 days before a deadline? Customize every rule individually."
+        second:
+          title: "Double Delivery Guarantee"
+          description: "Critical notifications are sent via <strong>dedicated SMS and email</strong>. We minimize the risk of missing an important deadline to zero."
+        third:
+          title: "Event-Driven Architecture"
+          description: "We react to changes in your Calendar <strong>instantaneously</strong>. This means <strong>minimal latency</strong> and consistently low server resource consumption."
