@@ -28,7 +28,7 @@ gem "sidekiq"                   # Przetwarzanie asynchroniczne
 gem "redis"                     # Back-end for Sidekiq
 gem "twilio-ruby"               # Sending SMS
 gem "view_component"            # To simplify and reuse views
-gem 'i18n'                      # Locales
+gem "i18n"                      # Locales
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
