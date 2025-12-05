@@ -1,0 +1,22 @@
+<section class="text-center py-20 bg-white border-b border-gray-100">
+  <div class="container mx-auto px-4 max-w-5xl">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-4 tracking-tight text-gray-900">
+      <%= t('homepage.heading.headline').html_safe %>
+    </h1>
+    <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto">
+      <%= t('homepage.heading.tagline_part1') %>
+      <span class="font-semibold text-green-700">
+        <%= t('homepage.heading.tagline_part2_instant') %>
+      </span>
+      <%= t('homepage.heading.and') %>
+      <span class="font-semibold text-green-700">
+        <%= t('homepage.heading.tagline_part3_precise') %>
+      </span>
+      <%= t('homepage.heading.tagline_part4') %>
+    </p>
+    <%= render ButtonComponent.new(text: t('homepage.heading.cta_button'), path: root_path) %>
+    <p class="mt-4 text-sm text-gray-500">
+      <%= t('homepage.heading.disclaimer') %>
+    </p>
+  </div>
+</section>
