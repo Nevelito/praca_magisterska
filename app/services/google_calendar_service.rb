@@ -9,12 +9,12 @@ class GoogleCalendarService
     authorize!
   end
 
-  def list_events(calendar_id = 'primary', max_results = 10)
+  def list_events(calendar_id = "primary", max_results = 10)
     events = @service.list_events(
       calendar_id,
       max_results: max_results,
       single_events: true,
-      order_by: 'startTime',
+      order_by: "startTime",
       time_min: Time.now.iso8601 # Pobierz tylko przyszłe wydarzenia
     )
     events.items # Zwraca listę wydarzeń
@@ -23,7 +23,7 @@ class GoogleCalendarService
     nil
   end
 
-  def get_event(event_id, calendar_id = 'primary')
+  def get_event(event_id, calendar_id = "primary")
     @service.get_event(calendar_id, event_id)
   rescue Google::Apis::ClientError => e
     Rails.logger.error "Błąd pobierania wydarzenia #{event_id}: #{e.message}"
@@ -36,7 +36,7 @@ class GoogleCalendarService
     authorizer = Google::Auth::UserRefreshCredentials.new(
       client_id: ENV["GOOGLE_CLIENT_ID"],
       client_secret: ENV["GOOGLE_CLIENT_SECRET"],
-      scope: ["https://www.googleapis.com/auth/calendar.readonly"],
+      scope: [ "https://www.googleapis.com/auth/calendar.readonly" ],
       access_token: @user.google_access_token,
       refresh_token: @user.google_refresh_token,
       expires_at: @user.token_expires_at

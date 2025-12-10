@@ -5,7 +5,7 @@ class CustomRemindersController < ApplicationController
   def index
     # Pobierz wszystkie przypomnienia dla current_user, posortowane chronologicznie
     @reminders = current_user.custom_reminders
-                             .where('event_start_time >= ?', Time.current) # Tylko przyszłe wydarzenia
+                             .where("event_start_time >= ?", Time.current) # Tylko przyszłe wydarzenia
                              .order(event_start_time: :asc)
   end
 
