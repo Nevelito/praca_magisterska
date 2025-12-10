@@ -1,0 +1,6 @@
+<div class="container mx-auto px-6 py-12 font-sans">
+  <div class="text-4xl border-b border-gray-300 pb-3 mb-10"><%= t("events.title") %></div>
+  <%= render Events::SectionComponent.new(title: t("events.this_week"), events: @this_week_events, time_range: "( #{Time.current.beginning_of_week.strftime('%d.%m')} - #{Time.current.end_of_week.strftime('%d.%m')} )") %>
+  <%= render Events::SectionComponent.new(title: t("events.next_week"), events: @next_week_events) %>
+  <%= render Events::SectionComponent.new(title: t("events.rest_events"), events: @rest_events) %>
+</div>

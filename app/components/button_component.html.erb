@@ -1,7 +1,9 @@
 <% if @link %>
-  <%= link_to @text, @path,
-              class: "inline-flex items-center justify-center px-10 py-3 border border-transparent text-base font-medium rounded-lg shadow-xl text-white bg-green-700 hover:bg-green-800 transition duration-300 transform hover:scale-105 #{if @delete then 'bg-red-700 hover:bg-red-800' end}" %>
+  <%= link_to @text, @path, data: @data,
+              class: "inline-flex items-center justify-center px-2 py-1 border border-transparent text-base font-medium rounded-lg shadow-xl text-white bg-green-700 hover:bg-green-800 transition duration-300 transform hover:scale-105 #{if @delete then 'bg-red-700 hover:bg-red-800' end}" %>
 <% else %>
   <%= button_to @text, @path,
-              class: "inline-flex items-center justify-center px-10 py-3 border border-transparent text-base font-medium rounded-lg shadow-xl text-white bg-green-700 hover:bg-green-800 transition duration-300 transform hover:scale-105 #{if @delete then 'bg-red-700 hover:bg-red-800' end}" %>
+                method: @method,
+                data: @data,
+                class: "inline-flex items-center justify-center px-2 py-1 border border-transparent text-base font-medium rounded-lg shadow-xl text-white bg-green-700 hover:bg-green-800 transition duration-300 transform hover:scale-105 #{if @delete then 'bg-red-700 hover:bg-red-800' end}" %>
 <% end %>

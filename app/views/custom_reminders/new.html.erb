@@ -1,0 +1,14 @@
+<%= turbo_frame_tag "modal" do %>
+  <div data-controller="modal" class="fixed inset-0 z-50 flex items-center justify-center">
+    <div data-action="click->modal#hideModal" class="absolute inset-0 bg-black/70"></div>
+    <div class="bg-white rounded-xl shadow-2xl w-full max-w-xl relative transform transition-all duration-300 scale-100 opacity-100 border border-gray-100">
+      <div class="flex justify-between items-start p-5 border-b border-gray-100 bg-gray-50 rounded-t-xl">
+        <div class="text-xl font-bold"><%= t("custom_reminder.new.new_reminder") %></div>
+      </div>
+      <div class="p-6">
+        <%= render CustomReminders::EventComponent.new(event_summary: @event_summary, event_start_time: @event_start_time) %>
+        <%= render CustomReminders::FormComponent.new(reminder: @reminder, user: current_user, event_summary: @event_summary, event_start_time: @event_start_time) %>
+      </div>
+    </div>
+  </div>
+<% end %>

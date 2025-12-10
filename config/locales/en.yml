@@ -1,5 +1,39 @@
 en:
-  hello: "Hello world"
+  controllers:
+    application:
+      alerts:
+        must_be_login: "You must be logged in to access this page."
+    custom_reminders:
+      alerts:
+        no_event_set: "No event was specified for setting a reminder."
+        no_event_found: "The event was not found in Google Calendar."
+        cannot_delete_reminder: "The reminder could not be deleted."
+      notice:
+        correct_create: "The reminder was created successfully"
+        correct_delete: "The reminder has been deleted."
+      errors:
+        time_passed: "The reminder time is already in the past. Please choose a later offset value."
+    events:
+      alerts:
+        try_login_again: "Failed to retrieve calendar data. Please try logging in again."
+    sessions:
+      alerts:
+        authenticate_error: "An authentication error occurred."
+      notice:
+        correct_login: "Successfully logged in and gained access to Google Calendar!"
+        correct_logout: "Successfully logged out."
+    users:
+      alerts:
+        update_profile_error: "An error occurred while updating your profile. Please check the information you entered."
+      notice:
+        correct_update: "Your profile has been successfully updated."
+  navbar:
+    welcome: "Welcome,"
+    events: "Events"
+    reminders: "Reminders"
+    profile: "Your profile"
+    logout: "Log Out"
+    login: "Sign in with Google"
   homepage:
     footer:
       diploma_project:
@@ -42,3 +76,80 @@ en:
         third:
           title: "Event-Driven Architecture"
           description: "We react to changes in your Calendar <strong>instantaneously</strong>. This means <strong>minimal latency</strong> and consistently low server resource consumption."
+  events:
+    title: "Schedule of Events"
+    this_week: "This Week"
+    next_week: "Next Week"
+    rest_events: "Later Events"
+    section:
+      no_events: "No events scheduled for this time frame."
+    tile:
+      description: "Description: "
+      add_reminder: "Add reminder"
+      place: "Place: "
+      weekdays:
+        monday: "Monday"
+        tuesday: "Tuesday"
+        wednesday: "Wednesday"
+        thursday: "Thursday"
+        friday: "Friday"
+        saturday: "Saturday"
+        sunday: "Sunday"
+      months:
+        january: "January"
+        february: "February"
+        march: "March"
+        april: "April"
+        may: "May"
+        june: "June"
+        july: "July"
+        august: "August"
+        september: "September"
+        october: "October"
+        november: "November"
+        december: "December"
+  users:
+    edit_profile: "Edit Profile"
+    form:
+      name: "Full Name"
+      phone: "Phone Number"
+      phone_info: "Optional. Used for sending SMS notifications."
+      standard_reminder_time: "Standard Reminder Time (minutes)"
+      reminder_time_info: "How early before the event the standard reminder should be sent."
+      cancel: "Cancel"
+      save: "Save"
+    show:
+      your_profile: "Your profile"
+      user_info: "General information"
+      calendar_info: "Calendar settings"
+      name: "Name:"
+      email: "Email:"
+      phone: "Phone:"
+      reminder: "Reminder:"
+      edit_profile: "Edit Profile"
+      before_event: "minutes before the event"
+  custom_reminder:
+    index:
+      reminders: "Reminders"
+      no_active_reminders: "No active custom reminders."
+      reminders_info: "You can set a reminder on the events page."
+      check_reminders: "View Events"
+    tile:
+      delete_reminder: "Delete reminder"
+      on: "On"
+      off: "Off"
+      set: "Set:"
+      minutes_before: "minutes before"
+      sure_to_delete_reminder: "Are you sure you want to delete this reminder?"
+    new:
+      new_reminder: "New reminder"
+      event:
+        for_event: "For event:"
+        start: "Start:"
+      form:
+        remind: "Remind (minutes before):"
+        remind_info: "The number of minutes before the event starts when the reminder should be sent.<br>A maximum of 1440 minutes, which is 24 hours."
+        remind_method: "Notification method:"
+        sms_info: "SMS requires a phone number to be provided in your profile."
+        cancel: "Cancel"
+        submit: "Set Reminder"

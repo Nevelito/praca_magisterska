@@ -1,0 +1,12 @@
+<%= turbo_frame_tag "modal" do %>
+  <div data-controller="modal" class="fixed inset-0 z-50 flex items-center justify-center">
+    <div data-action="click->modal#hideModal" class="absolute inset-0 bg-black/70"></div>
+
+    <div class="bg-white rounded-xl shadow-2xl w-full max-w-lg relative transform transition-all duration-300 scale-100 opacity-100 border border-gray-100">
+      <div class="flex justify-between items-start p-5 border-b border-gray-100 bg-gray-50 rounded-t-xl">
+        <div class="text-xl font-bold"><%= t("users.edit_profile") %></div>
+      </div>
+      <%= render Users::FormComponent.new(user: @user) %>
+    </div>
+  </div>
+<% end %>

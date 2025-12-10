@@ -22,7 +22,8 @@ gem "jbuilder"
 
 # gems that we for this project
 gem "google-api-client"         # Communication with API Google
-gem "omniauth"
+# gem "omniauth"
+# gem "omniauth-rails_csrf_protection"
 gem "omniauth-google-oauth2"    # Login and OAuth
 gem "sidekiq"                   # Przetwarzanie asynchroniczne
 gem "redis"                     # Back-end for Sidekiq
