@@ -1,9 +1,17 @@
 Rails.application.routes.draw do
   get "homepage/index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
-  get "/login", to: redirect("/auth/google_oauth2") # For login with Google
-  get "/auth/:provider/callback", to: "sessions#omniauth" # callback with Google user with tokens
+  # get "/login", to: "sessions#new"
+  # get "/auth/:provider/callback", to: "sessions#omniauth"
   get "/auth/failure", to: redirect("/")
+  #
+  get "/login", to: redirect("/auth/google_oauth2") # For login with Google
+  delete "/logout", to: "sessions#destroy", as: :logout
+  get "/auth/:provider/callback", to: "sessions#omniauth" # callback with Google user with tokens
+  resources :users
+  resources :events
+  resources :custom_reminders
+
 
   root "homepage#index" # Main view with info about application
 

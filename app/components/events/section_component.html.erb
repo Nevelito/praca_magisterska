@@ -1,0 +1,17 @@
+<div class="mt-10">
+  <div class="text-xl bg-gray-50 p-3 mb-6 border-l-4 border-green-500">
+    <%= @title %> <span class="text-gray-500 text-sm"><%= @time_range.presence %></span>
+  </div>
+</div>
+
+<% if @events.any? %>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <% @events.each do |event| %>
+      <%= render Events::TileComponent.new(event: event) %>
+    <% end %>
+  </div>
+<% else %>
+  <div class="bg-gray-50 p-8 text-center border border-gray-200 text-lg">
+    <%= t("events.section.no_events") %>
+  </div>
+<% end %>

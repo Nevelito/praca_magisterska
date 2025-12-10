@@ -23,6 +23,11 @@
   </head>
 
   <body>
+    <%= turbo_frame_tag :modal %>
+    <%= render partial: 'layouts/navbar' %>
+    <div id="flash">
+      <%= render 'layouts/flash' %>
+    </div>
     <%= yield %>
   </body>
 </html>

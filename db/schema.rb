@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_12_04_093229) do
+ActiveRecord::Schema[8.0].define(version: 2025_12_09_143058) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -23,6 +23,9 @@ ActiveRecord::Schema[8.0].define(version: 2025_12_04_093229) do
     t.string "latest_sidekiq_jid"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "event_summary"
+    t.datetime "event_start_time"
+    t.string "event_location"
     t.index ["user_id"], name: "index_custom_reminders_on_user_id"
   end
 
@@ -49,6 +52,7 @@ ActiveRecord::Schema[8.0].define(version: 2025_12_04_093229) do
     t.string "phone_number"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.integer "default_reminder_time", default: 15, null: false
     t.index ["email"], name: "index_users_on_email", unique: true
     t.index ["uid"], name: "index_users_on_uid", unique: true
   end

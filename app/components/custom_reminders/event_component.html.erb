@@ -1,0 +1,7 @@
+<div class="flex flex-col">
+  <div class="ml-1 font-medium"><%= t("custom_reminder.new.event.for_event") %></div>
+  <div class="mb-5 p-3 bg-teal-50 border-l-4 border-green-700 rounded">
+    <p class="text-lg font-bold"><%= @event_summary %></p>
+    <p class="text-sm text-green-700"><%= @event_start_time.strftime("%A, %d %B %H:%M") %></p>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+<div class="bg-white p-8 border-4 border-gray-100">
+  <div class="mb-6">
+    <h2 class="text-2xl font-medium mb-4"><%= t("users.show.user_info") %></h2>
+
+    <div class="flex flex-col space-y-3">
+      <p><span class="font-semibold w-32 inline-block"><%= t("users.show.name") %></span> <%= @user.name %></p>
+      <p><span class="font-semibold w-32 inline-block"><%= t("users.show.email") %></span> <%= @user.email %></p>
+      <p><span class="font-semibold w-32 inline-block"><%= t("users.show.phone") %></span> <%= @user.phone_number.presence || 'Nie podano' %></p>
+    </div>
+  </div>
+
+  <div class="border-t border-gray-100 pt-6 mt-6">
+    <h2 class="text-2xl font-medium mb-4"><%= t("users.show.calendar_info") %></h2>
+    <p>
+      <span class="font-semibold w-32 inline-block"><%= t("users.show.reminder") %></span>
+      <%= @user.default_reminder_time %> <%= t("users.show.before_event") %>
+    </p>
+  </div>
+
+  <div class="flex justify-end mt-5">
+    <%= render ButtonComponent.new(text: t("users.show.edit_profile"), path: edit_user_path, data: { turbo_frame: "modal" }) %>
+  </div>
+</div>

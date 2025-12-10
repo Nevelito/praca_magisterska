@@ -1,4 +1,42 @@
 pl:
+  controllers:
+    application:
+      alerts:
+        must_be_login: "Musisz się zalogować, aby uzyskać dostęp do tej strony."
+    custom_reminders:
+      alerts:
+        no_event_set: "Nie określono wydarzenia do ustawienia przypomnienia."
+        no_event_found: "Nie znaleziono wydarzenia w Kalendarzu Google."
+        cannot_delete_reminder: "Nie udało się usunąć przypomnienia."
+      notice:
+        correct_create: "Przypomnienie zostało utworzone pomyślnie"
+        correct_delete: "Przypomnienie zostało usunięte."
+      errors:
+        time_passed: "czas przypomnienia jest już w przeszłości. Wybierz późniejszą wartość offsetu."
+    events:
+      alerts:
+        try_login_again: "Nie udało się pobrać danych z kalendarza. Spróbuj zalogować się ponownie."
+    sessions:
+      alerts:
+        authenticate_error: "Wystąpił błąd autoryzacji."
+      notice:
+        correct_login: "Zalogowano i uzyskano dostęp do Kalendarza Google!"
+        correct_logout: "Wylogowano pomyślnie."
+    users:
+      alerts:
+        update_profile_error: "Wystąpił błąd podczas aktualizacji profilu. Sprawdź wprowadzone dane."
+      notice:
+        correct_update: "Profil został pomyślnie zaktualizowany."
+    alerts:
+    errors:
+    notice:
+  navbar:
+    welcome: "Witaj,"
+    events: "Wydarzenia"
+    reminders: "Przypomnienia"
+    profile: "Twój profil"
+    logout: "Wyloguj"
+    login: "Zaloguj się przez Google"
   homepage:
     footer:
       diploma_project:
@@ -41,3 +79,83 @@ pl:
         third:
           title: "Architektura Event-Driven"
           description: "Reagujemy na zmiany w Twoim Kalendarzu <strong>błyskawicznie</strong>. Oznacza to <strong>minimalną latencję</strong> i stałą, niską eksploatację zasobów serwera."
+  events:
+    title: "Harmonogram Wydarzeń"
+    this_week: "Bieżący Tydzień"
+    next_week: "Następny Tydzień"
+    rest_events: "Wydarzenia Późniejsze"
+    section:
+      no_events: "Brak zaplanowanych wydarzeń w tym przedziale czasowym."
+    tile:
+      description: "Opis: "
+      add_reminder: "Dodaj przypomnienie"
+      place: "Miejsce: "
+      weekdays:
+        monday: "Poniedziałek"
+        tuesday: "Wtorek"
+        wednesday: "Środa"
+        thursday: "Czwartek"
+        friday: "Piątek"
+        saturday: "Sobota"
+        sunday: "Niedziela"
+      months:
+        january: "Styczeń"
+        february: "Luty"
+        march: "Marzec"
+        april: "Kwiecień"
+        may: "Maj"
+        june: "Czerwiec"
+        july: "Lipiec"
+        august: "Sierpień"
+        september: "Wrzesień"
+        october: "Październik"
+        november: "Listopad"
+        december: "Grudzień"
+  users:
+    edit_profile: "Edycja Profilu"
+    form:
+      name: "Imię i nazwisko"
+      phone: "Numer Telefonu"
+      phone_info: "Opcjonalnie. Używany do wysyłki powiadomień SMS."
+      standard_reminder_time: "Standardowy czas przypomnienia (minuty)"
+      reminder_time_info: "Jak wcześnie przed wydarzeniem ma zostać wysłane standardowe przypomnienie."
+      cancel: "Anluluj"
+      save: "Zapisz"
+    show:
+      your_profile: "Twój profil"
+      user_info: "Informacje ogólne"
+      calendar_info: "Ustawienia kalendarza"
+      name: "Imię:"
+      email: "Email:"
+      phone: "Telefon:"
+      reminder: "Przypomnienie:"
+      edit_profile: "Edytuj Profil"
+      before_event: "minut przed wydarzeniem"
+
+  custom_reminder:
+    index:
+      reminders: "Przypomnienia"
+      no_active_reminders: "Brak aktywnych niestandardowych przypomnień."
+      reminders_info: "Możesz ustawić przypomnienie na stronie z wydarzeniami."
+      check_reminders: "Zobacz Wydarzenia"
+    tile:
+      delete_reminder: "Usuń przypomnienie"
+      on: "Włączony"
+      off: "Wyłączony"
+      set: "Ustawiono:"
+      minutes_before: "minut wcześniej"
+      sure_to_delete_reminder: "Czy na pewno chcesz usunąć to przypomnienie?"
+    new:
+      new_reminder: "Nowe przypomnienie"
+      event:
+        for_event: "Dla wydarzenia:"
+        start: "Start:"
+      form:
+        remind: "Przypomnij (minuty przed):"
+        remind_info: "Liczba minut przed startem wydarzenia, o której ma nastąpić przypomnienie.<br>Maksymalnie 1440 minuty czyli 24 godziny."
+        remind_method: "Metoda powiadomienia:"
+        sms_info: "SMS wymaga podanego numeru telefonu w profilu."
+        cancel: "Anuluj"
+        submit: "Ustaw Przypomnienie"
+
+

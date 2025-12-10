@@ -1,0 +1,24 @@
+<div class="p-6">
+  <%= form_with model: @user, url: user_path, method: :patch, data: { turbo_frame: "_top" }, html: { class: "space-y-6" } do |form| %>
+    <div>
+      <%= form.label :name, t("users.form.name"), class: "block font-medium mb-1" %>
+      <%= form.text_field :name, class: "w-full p-2 border border-gray-300 rounded-lg focus:ring-teal-500 focus:border-teal-500", placeholder: "Wprowadź imię" %>
+    </div>
+    <div>
+      <%= form.label :phone_number, t("users.form.phone"), class: "block font-medium mb-1" %>
+      <%= form.text_field :phone_number, class: "w-full p-2 border border-gray-300 rounded-lg focus:ring-teal-500 focus:border-teal-500", placeholder: "123456789" %>
+      <p class="text-xs text-gray-500 mt-1"><%= t("users.form.phone_info") %></p>
+    </div>
+    <div>
+      <%= form.label :default_reminder_time, t("users.form.standard_reminder_time"), class: "block font-medium mb-1" %>
+      <%= form.number_field :default_reminder_time, min: 5, max: 1440, class: "w-full p-2 border border-gray-300 rounded-lg focus:ring-teal-500 focus:border-teal-500", placeholder: "15" %>
+      <p class="text-xs text-gray-500 mt-1"><%= t("users.form.reminder_time_info")  %></p>
+    </div>
+    <div class="flex justify-end pt-4 border-t border-gray-100">
+      <button type="button" data-action="click->modal#hideModal" class="px-5 py-2 bg-gray-200 text-gray-700 font-medium rounded-lg hover:bg-gray-300 transition duration-150 mr-3">
+        <%= t("users.form.cancel") %>
+      </button>
+      <%= form.submit t("users.form.save"), class: "px-5 py-2 bg-green-700 text-white font-medium rounded-lg shadow-md hover:bg-green-800 transition duration-150 cursor-pointer" %>
+    </div>
+  <% end %>
+</div>
