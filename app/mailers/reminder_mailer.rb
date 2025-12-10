@@ -1,5 +1,5 @@
 class ReminderMailer < ApplicationMailer
-  default from: 'powiadomienia@newsaveel.com'
+  default from: "powiadomienia@newsaveel.com"
 
   def custom_reminder(custom_reminder)
     @reminder = custom_reminder

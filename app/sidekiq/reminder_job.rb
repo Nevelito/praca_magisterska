@@ -1,5 +1,4 @@
 class ReminderJob < ActiveJob::Base
-
   def perform(reminder_id)
     reminder = CustomReminder.includes(:user).find_by(id: reminder_id)
 
