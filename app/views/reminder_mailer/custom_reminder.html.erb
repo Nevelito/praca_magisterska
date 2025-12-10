@@ -1,0 +1,47 @@
+<html>
+<head>
+  <meta content='text/html; charset=UTF-8' http-equiv='Content-Type' />
+  <style>
+      body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 0; }
+      .container { width: 100%; max-width: 600px; margin: 0 auto; background-color: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-top: 5px solid #166534; }
+      .header { color: #333333; font-size: 24px; margin-bottom: 20px; border-bottom: 1px solid #eeeeee; padding-bottom: 10px; }
+      .content { color: #555555; font-size: 16px; line-height: 1.6; }
+      .event-details { background-color: #E0FFFF; padding: 15px; border-left: 3px solid #166534; margin-top: 20px; border-radius: 4px; }
+      .footer { font-size: 12px; color: #aaaaaa; text-align: center; margin-top: 30px; }
+      .highlight { font-weight: bold; color: #111111; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    Powiadomienie o Wydarzeniu
+  </div>
+
+  <div class="content">
+    <p>Witaj, <%= @user.name %>,</p>
+
+    <p>Pamiętaj o nadchodzącym wydarzeniu, na które ustawiłeś niestandardowe przypomnienie:</p>
+
+    <div class="event-details">
+      <p style="font-size: 18px; color: #111111; font-weight: bold;"><%= @reminder.event_summary %></p>
+      <p>
+        Data i czas:
+        <span class="highlight"><%= @reminder.event_start_time.strftime('%A, %d %B, %H:%M') %></span>
+      </p>
+
+      <% if @reminder.event_location.present? %>
+        <p>Lokalizacja: <%= @reminder.event_location %></p>
+      <% end %>
+    </div>
+
+    <p style="margin-top: 20px;">
+      To przypomnienie zostało wysłane zgodnie z Twoimi ustawieniami (<%= @reminder.reminder_time_offset %> minut wcześniej).
+    </p>
+  </div>
+
+  <div class="footer">
+    Jeśli masz pytania, skontaktuj się z administratorem.
+  </div>
+</div>
+</body>
+</html>
