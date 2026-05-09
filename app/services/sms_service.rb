@@ -2,7 +2,7 @@ class SmsService
   class << self
     def send(to:, body:)
       client.messages.create(
-        from: ENV.fetch('TWILIO_FROM'),
+        from: ENV.fetch("TWILIO_FROM"),
         to: to,
         body: body
       )
@@ -15,8 +15,8 @@ class SmsService
 
     def client
       @client ||= Twilio::REST::Client.new(
-        ENV.fetch('TWILIO_ACCOUNT_SID'),
-        ENV.fetch('TWILIO_AUTH_TOKEN')
+        ENV.fetch("TWILIO_ACCOUNT_SID"),
+        ENV.fetch("TWILIO_AUTH_TOKEN")
       )
     end
   end
