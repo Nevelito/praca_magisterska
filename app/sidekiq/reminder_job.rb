@@ -9,10 +9,11 @@ class ReminderJob < ActiveJob::Base
       Rails.logger.info "Wysłano przypomnienie e-mail dla wydarzenia: #{reminder.event_summary}"
     end
 
-    # 3. Wysyłka SMS (Wymaga integracji z dostawcą SMS, np. Twilio)
     if reminder.send_sms? && reminder.user.phone_number.present?
-      # Tutaj byłaby logika wysyłki SMS: SmsService.send_reminder(reminder.user.phone_number, reminder.event_summary)
-      Rails.logger.info "Wysłano przypomnienie SMS dla wydarzenia: #{reminder.event_summary}"
+      SmsService.send(
+        to: "+48#{reminder.user.phone_number}",
+        body: "Przypomnienie: #{reminder.event_summary}, #{reminder.event_start_time.strftime('%d.%m %H:%M')}. Wiecej informacji znajdziesz w wydarzeniu w Google Calendar."
+      )
     end
   end
 end
